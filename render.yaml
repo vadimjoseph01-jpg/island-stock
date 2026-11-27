@@ -1,0 +1,33 @@
+databases:
+  - name: island-stock-db
+    databaseName: island_stock
+    user: island_stock
+    plan: free
+    region: virginia
+    ipAllowList: []
+
+services:
+  - type: web
+    name: island-stock-web
+    runtime: node
+    region: virginia
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: island-stock-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: MANAGER_PASSWORD
+        sync: false
+      - key: STAFF_PASSWORD
+        sync: false
+      - key: MANAGEMENT_PASSWORD
+        sync: false
+

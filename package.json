@@ -1,0 +1,9 @@
+{
+  "name": "island-stock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Island Stock inventory management system",
+  "engines": {"node": "24.x"},
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express":"^5.1.0", "express-rate-limit":"^8.0.0","jsonwebtoken":"^9.0.2","pg":"^8.16.0"}
+}
