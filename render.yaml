@@ -4,7 +4,9 @@ databases:
     user: island_stock
     plan: free
     region: virginia
-    ipAllowList: []
+    ipAllowList:
+      - source: 74.220.49.0/24
+      - source: 74.220.57.0/24
 
 services:
   - type: web
@@ -12,14 +14,12 @@ services:
     runtime: node
     region: virginia
     plan: free
-    buildCommand: npm ci --omit=dev
-    startCommand: npm start
+    buildCommand: npm ci --prefix backend --omit=dev
+    startCommand: HOST=0.0.0.0 node backend/server.js
     healthCheckPath: /health
     envVars:
       - key: DATABASE_URL
-        fromDatabase:
-          name: island-stock-db
-          property: connectionString
+        sync: false
       - key: JWT_SECRET
         generateValue: true
       - key: ADMIN_PASSWORD
@@ -30,4 +30,3 @@ services:
         sync: false
       - key: MANAGEMENT_PASSWORD
         sync: false
-

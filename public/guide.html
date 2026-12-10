@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>User guide · Island Stock</title><link rel="icon" href="assets/mark.svg"><style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f6;color:#172e39;font:16px/1.6 'Segoe UI',sans-serif}main{max-width:1080px;margin:auto;padding:40px 24px 80px}a{color:#105b53}header{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:48px}header img{width:38px;vertical-align:middle;margin-right:10px}h1{font-size:clamp(32px,6vw,52px);line-height:1.1;letter-spacing:-.04em;margin:12px 0 20px}h2{margin-top:40px;font-size:23px}p{max-width:900px}.eyebrow{letter-spacing:.12em;text-transform:uppercase;color:#19756b;font-size:12px;font-weight:700}.card{background:white;border:1px solid #e2e8e6;border-radius:14px;padding:22px;margin:24px 0}.scroll{overflow:auto}table{border-collapse:collapse;min-width:700px;width:100%;font-size:14px;text-align:left}th,td{border-bottom:1px solid #e2e8e6;padding:14px 12px;vertical-align:top}th{background:#edf4f0}code{background:#edf4f0;padding:2px 4px;border-radius:3px}li{margin:8px 0}.pill{font-size:12px;padding:5px 10px;border-radius:20px;background:#e8f4ee;color:#105b53;white-space:nowrap}@media print{body{background:white}main{padding:0}header a{display:none}table{min-width:0}.scroll{overflow:visible}.card{break-inside:avoid}}
+</style></head><body><main>
+<header><strong><img src="assets/mark.svg" alt="">Island Stock</strong><a href="index.html">Open inventory workspace →</a></header>
+<h1>Inventory user guide</h1>
+<p>Sign in with the username and password issued for your account. Overview shows current stock levels, items at or below their reorder levels, and recent movements.</p>
+<h2>Products and suppliers</h2>
+<p>Search Products by name, code, or category. Open a product to check its balance, supplier, storage location, and reorder level. Administrators and inventory managers can add and edit products and suppliers.</p>
+<h2>Receiving and issuing stock</h2>
+<ol>
+<li>Open <strong>Stock movements</strong> and choose <strong>Receive</strong> or <strong>Issue</strong>.</li>
+<li>Select the product, enter a whole quantity and an optional reference, and review the resulting balance.</li>
+<li>Post the movement to update the balance and movement history. For an unfinished receipt, choose <strong>Save draft</strong>. Return to the same account in this browser and select <strong>Continue draft</strong> when you are ready to post.</li>
+</ol>
+<p>Use whole units for all products, including kilograms. The system checks available stock before posting an issue.</p>
+<h2>Profile permissions</h2>
+<div class="scroll"><table><thead><tr><th scope="col">Role</th><th scope="col">Available actions</th></tr></thead><tbody>
+<tr><th scope="row">Administrator and Inventory Manager</th><td>Manage products and suppliers, receive and issue stock, record adjustments with a reason, and run reports. Only administrators can change a product’s active status.</td></tr>
+<tr><th scope="row">Inventory Staff</th><td>View inventory, movement history and reports, receive and issue stock, and manage their own receipt drafts.</td></tr>
+<tr><th scope="row">Management</th><td>View inventory and movement history, run reports, and print or export results.</td></tr>
+</tbody></table></div>
+<h2>History and reports</h2>
+<p>Open <strong>Movement history</strong> to review a transaction’s date, reference, quantity, recorded user, and balances before and after posting. Use <strong>All dates</strong> for earlier movements. In <strong>Reports</strong>, choose current stock, low stock, or movements, then print or export the filtered results as a CSV file.</p>
+<h2>Saving your work</h2>
+<p>Inventory records are shared across signed-in devices. Choose <strong>Refresh inventory</strong> to load the latest balances. Receipt drafts stay on the same browser and account. If a stock request loses its response, keep the tab open. Choose Retry pending movement on the stock screen to send the same request again. Reloading this tab requires signing in again and preserves its pending request. Dates and times use Saint Lucia time.</p>
+<footer><p><a href="index.html">Return to Island Stock →</a></p></footer>
+</main></body></html>

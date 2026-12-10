@@ -1,0 +1,6 @@
+{
+ "name":"island-stock-recovery-backend","version":"1.0.0","private":true,"type":"module",
+ "engines":{"node":">=22"},
+ "scripts":{"start":"node --env-file=.env server.js","seed":"node --env-file=.env seed.js","db:init":"node --env-file=.env setup.js","test":"node --env-file=.env --test --test-concurrency=1 test/*.test.js"},
+ "dependencies":{"bcryptjs":"^3.0.0","cors":"^2.8.5","express":"^5.1.0","express-rate-limit":"^8.0.0","helmet":"^8.1.0","jsonwebtoken":"^9.0.2","pg":"^8.16.0"}
+}

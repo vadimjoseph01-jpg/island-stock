@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122b38">
+  <meta name="description" content="Manage products, suppliers, stock movements, and inventory reports with Island Stock.">
+  <title>Island Stock — Inventory workspace</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="profiles.js"></script>
+  <script defer src="time.js"></script>
+  <script defer src="/client/island-api.js"></script>
+  <script defer src="/client/prototype-mapping.js"></script>
+  <script defer src="api.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="app"></div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript>Enable JavaScript to manage products and stock movements in Island Stock.</noscript>
+</body>
+</html>
