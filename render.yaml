@@ -4,7 +4,9 @@ databases:
     user: island_stock
     plan: free
     region: virginia
-    ipAllowList: []
+    ipAllowList:
+      - source: 74.220.49.0/24
+      - source: 74.220.57.0/24
 
 services:
   - type: web
@@ -28,4 +30,3 @@ services:
         sync: false
       - key: MANAGEMENT_PASSWORD
         sync: false
-
