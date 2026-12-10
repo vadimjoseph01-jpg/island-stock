@@ -12,8 +12,8 @@ services:
     runtime: node
     region: virginia
     plan: free
-    buildCommand: npm ci --omit=dev
-    startCommand: npm start
+    buildCommand: npm ci --prefix backend --omit=dev
+    startCommand: HOST=0.0.0.0 node backend/server.js
     healthCheckPath: /health
     envVars:
       - key: DATABASE_URL
